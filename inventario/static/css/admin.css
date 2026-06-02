@@ -1,0 +1,92 @@
+.content-wrapper,
+.content {
+  background: #f5f6f8;
+}
+
+.content .container-fluid {
+  max-width: 1180px;
+}
+
+.change-form .card {
+  border-radius: 8px;
+  box-shadow: 0 14px 36px rgba(15, 23, 42, 0.08);
+}
+
+.change-form .card-body {
+  padding: 1.5rem;
+}
+
+.change-form fieldset {
+  border: 1px solid #e2e8f0;
+  border-radius: 8px;
+  margin-bottom: 1.25rem;
+  padding: 1.25rem;
+}
+
+.change-form fieldset h2 {
+  margin: 0 0 1rem;
+  color: #111827;
+  font-size: 1rem;
+  font-weight: 700;
+}
+
+.change-form .form-row {
+  display: grid;
+  grid-template-columns: 180px minmax(260px, 1fr);
+  gap: 1rem;
+  align-items: center;
+  padding: 0.75rem 0;
+}
+
+.change-form .form-row > div {
+  display: contents;
+}
+
+.change-form .form-row label {
+  width: auto;
+  margin: 0;
+  color: #1f2937;
+  font-weight: 700;
+  line-height: 1.25;
+  white-space: normal;
+}
+
+.change-form input[type="text"],
+.change-form input[type="number"],
+.change-form input[type="url"],
+.change-form select,
+.change-form textarea {
+  width: min(100%, 620px);
+  max-width: 100%;
+  border-radius: 6px;
+}
+
+.change-form textarea {
+  min-height: 130px;
+}
+
+.change-form .readonly img {
+  display: block;
+  max-width: 340px !important;
+  height: auto;
+}
+
+.submit-row,
+#submit-row {
+  position: sticky;
+  top: 1rem;
+}
+
+.submit-row input,
+#submit-row input {
+  width: 100%;
+  margin-bottom: 0.55rem;
+  white-space: normal;
+}
+
+@media (max-width: 900px) {
+  .change-form .form-row {
+    grid-template-columns: 1fr;
+    gap: 0.4rem;
+  }
+}
